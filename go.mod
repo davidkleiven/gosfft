@@ -1,9 +1,9 @@
 module github.com/davidkleiven/gosfft
 
-go 1.25.0
+go 1.25.9
 
 require (
-	gonum.org/v1/gonum v0.17.0
+	gonum.org/v1/gonum v0.18.0
 	gonum.org/v1/plot v0.17.0
 )
 
